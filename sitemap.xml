@@ -2,22 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://orvincia.com/</loc>
-    <lastmod>2026-08-05</lastmod>
-  </url>
-  <url>
-    <loc>https://orvincia.com/guide/</loc>
-    <lastmod>2026-08-05</lastmod>
-  </url>
-  <url>
-    <loc>https://orvincia.com/guide/fc-honbu-tsukurikata/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://orvincia.com/fc-package/</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://orvincia.com/fc-support/</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://orvincia.com/guide/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://orvincia.com/guide/fc-honbu-tsukurikata/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://orvincia.com/works/</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
 </urlset>

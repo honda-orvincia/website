@@ -1,0 +1,5 @@
+# 検索エンジンもAIの巡回も、すべて許可
+User-agent: *
+Allow: /
+
+Sitemap: https://orvincia.com/sitemap.xml
