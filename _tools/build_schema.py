@@ -9,7 +9,6 @@ import html, json, pathlib, re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 B = 'https://orvincia.com/'
 G = B + 'guide/'
-A = G + 'fc-honbu-tsukurikata/'
 ORG, PER, WEB = B + '#organization', B + '#honda', B + '#website'
 
 
@@ -81,10 +80,11 @@ def page(path, s):
         return [{'@type': 'CollectionPage', 'url': G, 'name': 'FC本部構築ガイド', 'inLanguage': 'ja',
                  'isPartOf': ref(WEB), 'publisher': ref(ORG)},
                 org, crumbs(('ホーム', B), ('FC本部構築ガイド', G))]
-    if path == 'guide/fc-honbu-tsukurikata/index.html':
+    if path.startswith('guide/'):  # 記事
+        A = B + path.removesuffix('index.html')
         h = text(re.search(r'<h1>(.*?)</h1>', s, re.S)[1])
         d = html.unescape(re.search(r'<meta name="description" content="(.*?)"', s)[1])
-        t = re.findall(r'<time datetime="(.*?)"', s)
+        t = re.findall(r'<time datetime="(.*?)"', s[:s.index('<h1')])  # 関連記事の日付は拾わない
         return [{'@type': 'Article', 'headline': h, 'description': d, 'datePublished': t[0], 'dateModified': t[-1], 'inLanguage': 'ja',
                  'image': B + 'og-image.png', 'mainEntityOfPage': A, 'author': ref(PER), 'publisher': ref(ORG)},
                 org, person, crumbs(('ホーム', B), ('FC本部構築ガイド', G), (h, A)), faq(s)]
@@ -98,8 +98,8 @@ def page(path, s):
     raise ValueError(path)
 
 
-for p in ('index.html', 'fc-package/index.html', 'fc-support/index.html', 'guide/index.html',
-          'guide/fc-honbu-tsukurikata/index.html', 'works/index.html'):
+ARTICLES = sorted(str(f.relative_to(ROOT)) for f in ROOT.glob('guide/*/index.html'))
+for p in ['index.html', 'fc-package/index.html', 'fc-support/index.html', 'guide/index.html', 'works/index.html', *ARTICLES]:
     f = ROOT / p
     s = f.read_text(encoding='utf-8')
     data = json.dumps({'@context': 'https://schema.org', '@graph': page(p, s)}, ensure_ascii=False, indent=1).replace('<', '\\u003c')

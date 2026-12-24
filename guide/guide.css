@@ -73,7 +73,7 @@
   .guide-card { padding: 24px 0; }
   .article-body h2 { margin-top: 48px; }
   .article-body table { display: block; overflow-x: auto; }
-  .article-body th, .article-body td { min-width: 120px; }
+  .article-body th, .article-body td { min-width: 88px; padding: 10px; }
   .field-note, .point-box, .author-box { padding: 20px 16px; }
   .article-cta { padding: 28px 16px; }
   .cta-buttons > a { width: 100%; }
