@@ -228,7 +228,7 @@ table.co a, .fact-strip a { text-decoration: underline; text-underline-offset: 4
 .disc li::before { content: ""; position: absolute; left: 2px; top: 15px; width: 6px; height: 6px; background: var(--ink); }
 .disc p { margin-top: 8px; }
 .price-note { margin-top: 20px; font-size: 15px; }
-.price-note a, .faq .a a { text-decoration: underline; text-underline-offset: 4px; }
+.price-note a, .faq .a a, .svc li a, .svc .price p a, .pkg td a, .price-table th a { text-decoration: underline; text-underline-offset: 4px; }
 
 .price-table { width: 100%; border-top: 1px solid var(--ink); }
 .price-table th, .price-table td { padding: 18px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }

@@ -76,6 +76,11 @@ def page(path, s):
                         [offer('加盟開発支援（別に成果報酬）', 100000, True), offer('店舗支援（SV）', 150000, True),
                          offer('本部実働（別に成果報酬）', 300000, True)]),
                 org, person, crumbs(('トップ', B), ('運営支援', B + 'fc-support/')), faq(s)]
+    if path == 'fc-lp/index.html':
+        return [service(B + 'fc-lp/', 'FC加盟店募集LP制作',
+                        'フランチャイズの加盟店を募集するためのLPを、構成と原稿から制作する。LPだけの依頼も可能。',
+                        [offer('加盟店募集LP', 300000)]),
+                org, person, crumbs(('トップ', B), ('募集LP制作', B + 'fc-lp/')), faq(s)]
     if path == 'guide/index.html':
         return [{'@type': 'CollectionPage', 'url': G, 'name': 'FC本部構築ガイド', 'inLanguage': 'ja',
                  'isPartOf': ref(WEB), 'publisher': ref(ORG)},
@@ -99,7 +104,7 @@ def page(path, s):
 
 
 ARTICLES = sorted(str(f.relative_to(ROOT)) for f in ROOT.glob('guide/*/index.html'))
-for p in ['index.html', 'fc-package/index.html', 'fc-support/index.html', 'guide/index.html', 'works/index.html', *ARTICLES]:
+for p in ['index.html', 'fc-package/index.html', 'fc-support/index.html', 'fc-lp/index.html', 'guide/index.html', 'works/index.html', *ARTICLES]:
     f = ROOT / p
     s = f.read_text(encoding='utf-8')
     data = json.dumps({'@context': 'https://schema.org', '@graph': page(p, s)}, ensure_ascii=False, indent=1).replace('<', '\\u003c')

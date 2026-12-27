@@ -1,0 +1,22 @@
+/* FC加盟店募集LP制作だけの部品。本体のデザインは /site2.css */
+@import url("/site2.css");
+
+/* 最初の画面：見本のパソコン画面に、スマートフォンの画面を重ねる */
+.hero--sub .hero-inner:has(.lp-hero) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.lp-hero { position: relative; padding-bottom: 32px; }
+.lp-hero .pc { width: 100%; border: 1px solid var(--line); }
+.lp-hero .sp { position: absolute; left: 0; bottom: 0; width: 23%; border: 4px solid var(--ink); border-radius: 12px; }
+.lp-hero figcaption { margin-top: 8px; padding-left: 26%; font-size: 13px; color: var(--ink-2); text-align: right; }
+
+/* 見本の画面3枚 */
+.lp-shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+.lp-shots img { width: 100%; border: 1px solid var(--line); }
+.lp-shots figcaption { margin-top: 12px; font-size: 14px; line-height: 1.7; }
+.lp-shots figcaption b { display: block; font-size: 16px; }
+
+@media (max-width: 920px) {
+  .hero--sub .hero-inner:has(.lp-hero) { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 720px) {
+  .lp-shots { grid-template-columns: repeat(3, 72%); gap: 16px; overflow-x: auto; margin-right: -16px; padding-right: 16px; }
+}
