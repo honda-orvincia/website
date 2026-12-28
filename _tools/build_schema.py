@@ -77,9 +77,10 @@ def page(path, s):
                          offer('本部実働（別に成果報酬）', 300000, True)]),
                 org, person, crumbs(('トップ', B), ('運営支援', B + 'fc-support/')), faq(s)]
     if path == 'fc-lp/index.html':
-        return [service(B + 'fc-lp/', 'FC加盟店募集LP制作',
-                        'フランチャイズの加盟店を募集するためのLPを、構成と原稿から制作する。LPだけの依頼も可能。',
-                        [offer('加盟店募集LP', 300000)]),
+        return [service(B + 'fc-lp/', 'フランチャイズ加盟店募集のLP制作',
+                        'フランチャイズの加盟店を募集するためのLPを、構成と原稿から制作する。LPだけの依頼のほか、広告運用や本部構築とあわせた依頼もできる。',
+                        [offer('LP制作のみ', 150000), offer('LP制作＋広告運用（LP制作費0円・最低契約期間6か月・広告費は別）', 50000, True),
+                         offer('LP制作＋本部構築', 200000, True)]),
                 org, person, crumbs(('トップ', B), ('募集LP制作', B + 'fc-lp/')), faq(s)]
     if path == 'guide/index.html':
         return [{'@type': 'CollectionPage', 'url': G, 'name': 'FC本部構築ガイド', 'inLanguage': 'ja',

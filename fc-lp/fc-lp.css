@@ -17,6 +17,11 @@
 .lp-fv figure > a { display: block; }
 .lp-sub { margin: 48px 0 20px; font-weight: 700; }
 
+/* 料金表：「LP制作費 0円」を月額の上に小さく添える */
+.price-table td .pre { display: block; font-size: 15px; line-height: 1.6; }
+.hero-note a { text-decoration: underline; text-underline-offset: 4px; }
+.svc-note a { text-decoration: underline; text-underline-offset: 4px; }
+
 @media (max-width: 920px) {
   .hero--sub .hero-inner:has(.lp-hero) { grid-template-columns: minmax(0, 1fr); }
 }
