@@ -67,8 +67,8 @@ def page(path, s):
     if path == 'fc-package/index.html':
         return [service(B + 'fc-package/', 'FC本部構築パッケージ',
                         '加盟店の募集を始めるまでに必要な5つ（数字・契約書一式・募集資料・募集LP・面談の型）を、標準3ヶ月でつくる。',
-                        [offer('準備フェーズ一式（標準3ヶ月）', 1200000), offer('本部設計のみ', 200000, True),
-                         offer('加盟店募集資料一式', 300000), offer('加盟店募集LP', 300000)]),
+                        [offer('準備フェーズ一式（標準3ヶ月）', 1050000), offer('本部設計のみ', 200000, True),
+                         offer('加盟店募集資料一式', 300000), offer('加盟店募集LP', 150000)]),
                 org, person, crumbs(('トップ', B), ('構築パッケージ', B + 'fc-package/')), faq(s)]
     if path == 'fc-support/index.html':
         return [service(B + 'fc-support/', 'FC本部運営支援',
