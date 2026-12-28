@@ -15,6 +15,9 @@
 .work { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 48px; align-items: start; padding: 48px 0; border-top: 1px solid var(--line); }
 .work .pic img { width: 100%; border: 1px solid var(--line); }
 .work .pic img + img { margin-top: 16px; }
+.work .pic.tri { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+.work .pic.tri img:first-child { grid-column: 1 / -1; }
+.work .pic.tri img + img { margin-top: 0; }
 .work .kind { font-size: 14px; font-weight: 700; color: var(--ink-2); }
 .work h3 { font-size: clamp(20px, 2.2vw, 24px); font-weight: 700; line-height: 1.5; }
 .work .kind + h3 { margin-top: 4px; }
@@ -23,7 +26,7 @@
 .work li { position: relative; padding: 5px 0 5px 18px; line-height: 1.7; }
 .work li::before { content: ""; position: absolute; left: 2px; top: 16px; width: 6px; height: 6px; background: var(--ink); }
 .work .tech { margin-top: 16px; font-size: 13px; color: var(--ink-2); }
-.work .see { display: inline-block; margin-top: 12px; padding: 8px 0; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.work .see { display: inline-block; margin-top: 12px; margin-right: 20px; padding: 8px 0; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
 
 /* 画面をお見せできない仕事 */
 .ops { border-top: 1px solid var(--line); }

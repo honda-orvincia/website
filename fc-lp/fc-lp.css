@@ -13,6 +13,9 @@
 .lp-shots img { width: 100%; border: 1px solid var(--line); }
 .lp-shots figcaption { margin-top: 12px; font-size: 14px; line-height: 1.7; }
 .lp-shots figcaption b { display: block; font-size: 16px; }
+.lp-fv figcaption a { display: block; margin-top: 4px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.lp-fv figure > a { display: block; }
+.lp-sub { margin: 48px 0 20px; font-weight: 700; }
 
 @media (max-width: 920px) {
   .hero--sub .hero-inner:has(.lp-hero) { grid-template-columns: minmax(0, 1fr); }

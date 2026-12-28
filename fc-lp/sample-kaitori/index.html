@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>買取専門店 めきき堂（架空）｜フランチャイズ加盟募集LPの見本</title>
+<meta name="description" content="フランチャイズ加盟募集LPの見本です。法人の新規事業としての加盟を想定し、悩み、選ばれる理由、収益モデル、開業資金の内訳、サポート、開業の流れ、資料請求までを1ページにまとめています。">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,600;1,600&family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--d0:#2a0609;--d1:#4d0c12;--d2:#8e1a22;--d3:#c9363f;--tint:#f8dede;--glow:rgba(255,150,130,.4);--pale:#f3d2cf;--soft:#f5f0ef;--pt:rgba(142,26,34,.05);--h1s:8.7vw;--h1p:46px;--hx:40%}
+/* FC加盟店募集LPの型（kata）
+   色は各ページの :root に書く7つの変数（--d0〜--d3, --tint, --glow, --pale, --soft, --pt）だけで変える。
+   ここから下は、どのブランドでも同じ。 */
+:root{--ink:#16181a;--sub:#5b6468;--gd:#a9782a;--gl:#f0dc9c;--gold:linear-gradient(180deg,#f7e9b4 0%,#dfc070 36%,#b98d34 68%,#e6cd86 100%);--red:#c9252c;--se:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;--nu:"Bodoni Moda","Noto Serif JP",serif;--m12:color-mix(in srgb,var(--d1),var(--d2));--m23:color-mix(in srgb,var(--d2),var(--d3))}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#fff;color:var(--ink);font:400 15.5px/1.85 "Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;-webkit-text-size-adjust:100%;padding-bottom:84px;overflow-x:hidden}
+img{display:block;width:100%;height:auto;object-fit:cover}a{color:inherit}
+h1,h2,h3{font-family:var(--se);font-weight:700;line-height:1.5;word-break:auto-phrase}
+.w{width:min(960px,100% - 36px);margin-inline:auto}
+.smp{background:#0f1f3d;color:#fff;font-size:12px;font-weight:700;line-height:1.6;padding:8px 16px;position:relative;z-index:5}
+:focus-visible{outline:3px solid var(--d3);outline-offset:3px}
+.gt{background:linear-gradient(180deg,#fff6cf 0%,#ecd48c 38%,#c59a3e 70%,#f0dc9c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 2px rgba(0,0,0,.4))}
+
+/* 資料請求のボタン */
+.cta{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:14px;width:min(88%,360px);margin:0 auto;padding:15px 20px;border-radius:999px;background:linear-gradient(180deg,#f6e6ab 0%,#dbbb66 42%,#b68a31 100%);color:#231803;font:900 18px/1.4 "Noto Sans JP",sans-serif;letter-spacing:.08em;text-decoration:none;border:0;cursor:pointer;box-shadow:0 6px 0 #7d5c18,0 12px 20px rgba(60,40,0,.28)}
+.cta::before{content:"";position:absolute;inset:2px 2px 52% 2px;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0))}
+.cta::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:36%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-20deg);animation:sh 3.8s infinite}
+.cta span{position:relative}.cta .ar{font-size:22px;line-height:1}
+.cta:active{transform:translateY(3px);box-shadow:0 3px 0 #7d5c18,0 6px 12px rgba(60,40,0,.28)}
+@keyframes sh{0%,64%{left:-60%}100%{left:130%}}
+.mid{padding:34px 0 0;text-align:center}.mid.s{padding-top:20px}
+
+/* 斜めに切った写真 */
+.pg{position:absolute;filter:drop-shadow(0 6px 12px rgba(0,0,0,.3))}
+.pg i{display:block;height:100%;background:#fff;padding:4px;clip-path:polygon(var(--k) 0,100% 0,calc(100% - var(--k)) 100%,0 100%)}
+.pg img{width:100%;height:100%;clip-path:polygon(var(--k) 0,100% 0,calc(100% - var(--k)) 100%,0 100%)}
+
+/* 資料の冊子 */
+.bk{position:relative;display:block;width:9.4em;height:13em;font-size:16px;flex-shrink:0}
+.bk span{position:absolute;inset:0;background:#fff;display:block}
+.bk .p2{transform:rotate(9deg) translate(1.9em,-.2em);box-shadow:0 .5em 1.1em rgba(0,0,0,.28);background:#fff linear-gradient(90deg,var(--d2) 0 12%,transparent 0 22%,var(--d3) 0 34%,transparent 0 44%,#c9a24e 0 56%,transparent 0 66%,#c9a24e 0 78%,transparent 0) 60% 78%/62% 34% no-repeat}
+.bk .p1{transform:rotate(-5deg);box-shadow:0 .6em 1.4em rgba(0,0,0,.34);overflow:hidden;text-align:center;background:linear-gradient(180deg,#fff 0 46%,var(--d1) 46% 100%)}
+.bk .p1 img{height:46%}
+.bk .p1 b{position:static;display:block;background:none;color:#f0dc9c;font:600 1.15em/1 var(--nu);letter-spacing:.16em;margin-top:.8em}
+.bk .p1 em{display:block;color:#fff;font:700 .72em/1.5 var(--se);font-style:normal;margin-top:.55em}
+.bk .p1 u{display:inline-block;text-decoration:none;background:var(--gold);color:#231803;font:700 .5em/1 "Noto Sans JP",sans-serif;padding:.5em .9em;margin-top:.9em}
+.bk .fr{position:absolute;inset:auto;right:-1.1em;top:-1.2em;width:3.6em;height:3.6em;border-radius:50%;background:var(--red);color:#fff;font:900 .95em/1 "Noto Sans JP",sans-serif;display:grid;place-items:center;transform:rotate(10deg);box-shadow:0 .2em .5em rgba(0,0,0,.3);border:2px solid #fff}
+
+/* ファーストビュー */
+.fv{position:relative;overflow:hidden;background:var(--soft)}
+.fv::before{content:"";position:absolute;inset:-30px;background:url(img/hero.webp) center/cover;filter:blur(14px) brightness(1.1);opacity:.6}
+.fv::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.25),rgba(255,255,255,.82) 74%,#fff)}
+.fvi{position:relative;z-index:1}
+.pl{display:none}
+.pr{position:relative;height:252px}
+.pr .a{left:-10%;top:14px;width:84%;height:212px;--k:16%;z-index:1}
+.pr .b,.pr .c{display:none}
+.hito{position:absolute;z-index:3;right:-1%;top:6px;height:262px;width:auto;filter:drop-shadow(0 10px 16px rgba(0,0,0,.28))}
+.pr .bk{display:none}
+.fc{position:relative;z-index:4;margin-top:-18px;text-align:center;padding-bottom:30px}
+.bd{color:#fff;padding:34px 18px 70px;background:radial-gradient(120% 90% at 88% 112%,var(--glow),transparent 60%),linear-gradient(135deg,var(--d0),var(--m12) 58%,var(--d2));clip-path:polygon(0 18px,100% 0,100% calc(100% - 18px),0 100%)}
+.lg{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:500;color:var(--tint);line-height:1.3;text-align:left}
+.lg svg{width:26px;height:26px;stroke:#f0dc9c;fill:none;stroke-width:2.4;stroke-linecap:round}
+.lg b{font:600 21px/1 var(--nu);letter-spacing:.16em;color:#fff}
+h1{margin-top:10px}
+h1 .ct{display:flex;align-items:baseline;justify-content:center;gap:8px;font-size:20px;font-weight:600;letter-spacing:.06em}
+h1 .ct b{font:italic 600 76px/1 var(--nu);letter-spacing:0;margin-right:4px}
+h1 .gt{display:block;font-weight:900;font-size:min(var(--h1s,9.3vw),62px);letter-spacing:.02em;line-height:1.35;white-space:nowrap}
+.ld{margin-top:8px;font-weight:700;font-size:15.5px;line-height:1.75;text-shadow:0 1px 2px rgba(0,0,0,.5)}.ld b{color:#f0dc9c;font-weight:900;font-size:1.12em}
+.md{position:relative;display:flex;justify-content:center;gap:9px;margin:-50px 0 0;padding:0 12px}
+.m{position:relative;width:23.5%;max-width:104px;aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#3a2606;font:700 10.5px/1.3 var(--se);background:radial-gradient(circle at 30% 22%,#fffbe0 0,#f1dc97 20%,#cfa548 52%,#a67c26 76%,#e6cb7c 100%);box-shadow:0 0 0 2px #fbeeb8,0 0 0 4px #a87f2a,0 6px 12px rgba(0,0,0,.35)}
+.m::before{content:"";position:absolute;inset:4px;border-radius:50%;border:1px solid rgba(110,76,14,.55)}
+.m b{font:900 22px/1.15 var(--se);letter-spacing:-.01em}.m b small{font-size:11.5px;font-weight:700}
+.fc .cta{margin-top:26px}
+.nt{font-size:11px;color:#5b6468;margin-top:16px}
+
+/* 見出し */
+section{position:relative}
+.h2{text-align:center;font-size:clamp(24px,6.6vw,38px);letter-spacing:.03em}
+.h2 em{font-style:normal;color:var(--d2)}
+.en{display:block;text-align:center;font:500 17px/1.2 var(--nu);letter-spacing:.06em;color:var(--d2);margin-bottom:2px}
+.sb{text-align:center;color:var(--sub);font-size:14px;margin-top:10px}
+.pill{position:relative;display:inline-block;background:linear-gradient(180deg,var(--m12),var(--d0));color:#fff;font:700 clamp(17px,4.7vw,25px)/1.5 var(--se);letter-spacing:.06em;padding:7px 26px 9px;border-radius:999px;box-shadow:0 6px 14px rgba(0,0,0,.26)}
+.pill::after{content:"";position:absolute;left:50%;top:100%;transform:translate(-50%,-1px);border:9px solid transparent;border-top-color:var(--d0);border-bottom:0}
+.pill b{color:#f0dc9c;font-size:1.28em;font-weight:700;line-height:1}
+.pw{text-align:center}.pill.s{font-size:clamp(14px,3.85vw,22px);padding-inline:20px}
+
+/* お悩み */
+.ny{background:linear-gradient(180deg,var(--d0) 0%,var(--d1) 44%,var(--d2) 76%,var(--pale) 100%);color:#fff;padding:54px 0 18px;text-align:center;margin-top:-1px}
+.ny .h2{text-shadow:0 2px 8px rgba(0,0,0,.4)}
+.ck{display:grid;gap:13px;margin-top:28px;list-style:none;text-align:left}
+.ck li{position:relative;background:linear-gradient(135deg,#fff 0%,#f0f3f3 55%,#d9dfdf 100%);color:var(--ink);border-radius:3px;padding:16px 14px 16px 54px;font-weight:500;line-height:1.65;box-shadow:0 8px 18px rgba(0,0,0,.35)}
+.ck li::before{content:"";position:absolute;left:0;top:0;width:38px;height:38px;background:linear-gradient(135deg,var(--d3),var(--d2));border-radius:3px 0 6px 0}
+.ck li::after{content:"";position:absolute;left:14px;top:9px;width:8px;height:14px;border-right:3px solid #fff;border-bottom:3px solid #fff;transform:rotate(42deg)}
+.ck b{display:block;color:var(--d2);font-weight:900;font-size:16.5px}
+.tn{font:700 clamp(21px,5.9vw,33px)/1.6 var(--se);margin-top:44px;text-shadow:0 2px 10px rgba(0,0,0,.6);letter-spacing:.04em}
+.cv{display:block;width:44px;height:58px;margin:14px auto 0;fill:var(--m12)}
+
+/* 解決 */
+.kk{overflow:hidden;padding:26px 0 0;background:#fff repeating-radial-gradient(circle at -12% 112%,transparent 0 26px,var(--pt) 26px 27px)}
+.kk .h2{font-size:clamp(25px,7vw,40px)}
+.ls{margin-top:22px;font-size:14.5px;line-height:2.05}.ls span,.ls b{display:block}.ls b{font-weight:900;font-size:15.5px}
+.kk .ph{margin:26px -18px 0;clip-path:polygon(0 16%,100% 0,100% 100%,0 100%)}.kk .ph img{aspect-ratio:16/11}
+
+/* 選ばれる理由 */
+.ry{padding:0 0 10px;background:#fff repeating-radial-gradient(circle at 112% 30%,transparent 0 26px,var(--pt) 26px 27px)}
+.ry .pw{position:relative;z-index:3;margin-top:-24px}
+.r{position:relative;margin:50px 18px 0 0;padding:112px 20px 28px;color:#fff;background:linear-gradient(105deg,#0b0b0b 0%,#222 52%,#4f4433 100%);border-radius:0 40px 4px 0;box-shadow:0 12px 26px rgba(0,0,0,.22)}
+.r img{position:absolute;left:18px;top:-24px;width:54%;aspect-ratio:16/10;border-radius:16px 4px 4px 4px;box-shadow:0 8px 18px rgba(0,0,0,.4)}
+.no{position:absolute;right:22px;top:20px;display:flex;align-items:flex-end;gap:8px;color:#e9d7a6}
+.no span{font:600 15px/1.5 var(--se);border-top:1px solid;border-bottom:1px solid;padding:0 3px;margin-bottom:9px}
+.no b{font:500 62px/.9 var(--nu);background:linear-gradient(180deg,#fff3c4,#c9a24e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.r h3{font-weight:600;font-size:21px;letter-spacing:.03em}
+.r p{color:#dedede;font-size:14.5px;margin-top:10px}.r p b{color:#f0dc9c;font-weight:700}
+.r small{display:block;color:#9c9c9c;font-size:11px;margin-top:10px}
+.r:nth-child(even){margin:50px 0 0 18px;border-radius:40px 0 0 4px;background:linear-gradient(255deg,#0b0b0b 0%,#222 52%,#4f4433 100%)}
+.r:nth-child(even) img{left:auto;right:18px;border-radius:4px 16px 4px 4px}.r:nth-child(even) .no{right:auto;left:22px}
+
+/* 収益モデル */
+.sk{padding:44px 0 56px;background:var(--soft) repeating-radial-gradient(circle at -12% 0%,transparent 0 26px,var(--pt) 26px 27px)}
+.bx{position:relative;margin-top:30px;border-radius:6px;color:#fff;padding:46px 14px 22px;background:radial-gradient(95% 70% at 80% 108%,var(--glow),transparent 62%),linear-gradient(160deg,var(--d0),var(--d1) 58%,var(--m12));box-shadow:0 16px 34px rgba(0,0,0,.3)}
+.bx::before{content:"";position:absolute;left:50%;top:-1px;transform:translateX(-50%);border:22px solid transparent;border-top-color:var(--soft);border-bottom:0;border-top-width:18px}
+.bx h3{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:600;font-size:clamp(19px,5.4vw,28px);letter-spacing:.06em;white-space:nowrap}
+.bx h3::before,.bx h3::after{content:"";width:18px;height:1px;background:var(--tint);flex-shrink:0}
+.cap{text-align:center;color:var(--tint);font-size:12px;margin-top:2px;opacity:.85}
+.kp{display:grid;gap:11px;margin-top:20px}
+.kp div{display:grid;grid-template-columns:122px 1fr;filter:drop-shadow(0 3px 6px rgba(0,0,0,.35))}
+.kp dt{position:relative;z-index:1;display:flex;align-items:center;background:linear-gradient(180deg,var(--m23),var(--d1));font-weight:700;font-size:13px;line-height:1.4;padding:10px 22px 10px 12px;clip-path:polygon(0 0,86% 0,100% 50%,86% 100%,0 100%);border-radius:3px 0 0 3px}
+.kp dd{margin-left:-16px;display:flex;align-items:baseline;gap:3px;background:linear-gradient(90deg,#fff 0%,#eef0f0 55%,#c6cccc 100%);color:var(--ink);padding:4px 10px 4px 28px;font-weight:900;font-size:15px;border-radius:0 3px 3px 0}
+.kp dd b{font-size:33px;line-height:1.3;color:var(--gd);font-weight:900;letter-spacing:.01em}
+.ch{margin-top:24px}.ch figcaption{font-size:12.5px;color:var(--tint);margin-bottom:6px;font-weight:500;text-align:center}
+.ch svg{display:block;width:100%;height:auto;max-width:440px;margin-inline:auto;filter:drop-shadow(0 0 8px var(--glow))}
+.uc{margin-top:26px;background:#fff;border-radius:6px;box-shadow:0 8px 22px rgba(0,0,0,.1);overflow:hidden}
+.uc h4{background:linear-gradient(90deg,var(--d1),var(--d2));color:#fff;font:600 17px/1.5 var(--se);padding:10px 18px;letter-spacing:.04em}
+.uc table{width:100%;border-collapse:collapse;font-size:14.5px}
+.uc th,.uc td{border-bottom:1px solid #e1e5e5;padding:11px 18px;font-weight:400;text-align:left}
+.uc td{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700}
+.uc td.p{font-weight:400;color:var(--sub);font-size:12.5px;padding-left:0;width:4.6em}
+.uc td.l{text-align:left;white-space:normal;font-weight:500}
+.uc table.kv th{white-space:nowrap;width:1%;background:#f3f5f5;font-weight:700;font-size:13.5px}
+.uc td+td,.uc th+td{padding-left:6px}
+.uc tr.t th,.uc tr.t td{background:#fbf3d6;font-weight:900;border-bottom:0;font-size:17px;color:#6b4a0c}
+.uc tr.t td.p{font-size:12.5px;font-weight:700}
+.uc tr.g th,.uc tr.g td{background:#f3f5f5;font-weight:700}
+/* 3つの場合を横に並べる表 */
+.uc table.c3 th,.uc table.c3 td{padding:11px 6px;text-align:center;font-size:13.5px}
+.uc table.c3 th:first-child{text-align:left;padding-left:14px;font-size:12.5px;line-height:1.5}
+.uc table.c3 thead th{background:#f3f5f5;font-weight:700;font-size:12.5px}
+.uc table.c3 .on{background:#fbf3d6;color:#6b4a0c;font-weight:900}
+.uc table.c3 td b{font-size:17px}
+.note{font-size:11.5px;color:var(--sub);line-height:1.7;padding:12px 18px 16px}
+.note b{display:block;color:var(--ink);font-size:13px;font-weight:700;margin-bottom:4px}
+
+/* サポート */
+.sp{overflow:hidden;padding:56px 0 60px;background:#e4ebee}
+.sp::before{content:"";position:absolute;inset:-24px;background:url(img/bg.webp) center/cover;filter:blur(9px);opacity:.42}
+.sp::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.3),rgba(232,236,240,.9) 46%,#e8ecf0)}
+.sp .w{position:relative;z-index:1;text-align:center}
+.sp .h2{margin-top:24px;font-size:clamp(22px,6vw,34px)}.sp .h2 b{font-size:1.32em;font-weight:900}
+.sg{display:grid;gap:44px;margin-top:48px;text-align:left}
+.sg article{position:relative;background:#fff;border-radius:6px;padding:36px 18px 18px;box-shadow:0 10px 24px rgba(20,40,60,.16)}
+.sg h3{position:absolute;left:50%;top:-20px;transform:translateX(-50%);min-width:158px;text-align:center;color:#fff;font-weight:600;font-size:22px;letter-spacing:.14em;padding:2px 28px 5px;background:linear-gradient(180deg,var(--d3),var(--m23));clip-path:polygon(0 0,100% 0,93% 100%,7% 100%)}
+.sg article:nth-child(2) h3{background:linear-gradient(180deg,var(--d2),var(--m12))}
+.sg article:nth-child(3) h3{background:linear-gradient(180deg,var(--d1),var(--d0))}
+.sg article+article::before{content:"";position:absolute;left:50%;top:-40px;transform:translateX(-50%);border:11px solid transparent;border-top:14px solid #c9a24e;border-bottom:0}
+.sg ul{list-style:none}.sg li{position:relative;padding:5px 0 5px 18px;font-size:14.5px;font-weight:700;line-height:1.65}
+.sg li::before{content:"";position:absolute;left:3px;top:15px;width:7px;height:7px;border-radius:50%;background:var(--d3)}
+.sg li small{display:block;font-size:12px;font-weight:400;color:var(--sub)}
+
+/* ブランド */
+.br{overflow:hidden;padding:50px 0 56px;background:#f3f4f4 linear-gradient(118deg,transparent 0 24%,rgba(0,0,0,.04) 24.2%,transparent 25.2%,transparent 49%,rgba(0,0,0,.03) 49.3%,transparent 50.6%,transparent 74%,rgba(0,0,0,.04) 74.2%,transparent 75%)}
+.bc{position:relative;height:250px;margin:0 -18px}
+.bc .a{left:-4%;top:6px;width:80%;height:196px;--k:17%}
+.bc .b{right:-5%;top:20px;width:42%;height:104px;--k:20%}
+.bc .c{right:3%;top:136px;width:40%;height:100px;--k:20%}
+.bt{text-align:center;margin-top:22px}
+.bl{display:inline-flex;align-items:center;gap:10px;color:var(--gd)}
+.bl svg{width:44px;height:44px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
+.bl b{font:600 34px/1 var(--nu);letter-spacing:.14em}.bl span span{display:block;font:600 12px/1.4 var(--se);letter-spacing:.3em;text-align:left;margin-top:5px}
+.br h2{font-size:clamp(21px,5.7vw,30px);margin-top:16px;line-height:1.6}.br h2 b{font:600 1.25em/1 var(--nu);letter-spacing:.06em}
+.bt p{text-align:left;font-size:14.5px;margin-top:14px}.bt p b{font-weight:900}
+.tk{display:grid;gap:32px;margin-top:48px}
+.tk article{position:relative;background:#fff;padding:46px 20px 24px;box-shadow:0 8px 22px rgba(0,0,0,.12);text-align:center}
+.tg{position:absolute;left:-8px;top:-14px;display:flex;align-items:baseline;gap:3px;background:var(--gold);color:#2b1d04;font:700 15px/1.5 var(--se);padding:3px 24px 4px 14px;clip-path:polygon(0 0,100% 0,88% 100%,0 100%)}
+.tg b{font:500 23px/1.1 var(--nu)}
+.tk svg{width:62px;height:62px;margin:0 auto 10px;display:block;stroke:var(--ink);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.tk h3{font-weight:600;font-size:19px;line-height:1.55;padding-bottom:14px;border-bottom:1px solid #c9cdcd}
+.tk p{text-align:left;font-size:14px;margin-top:14px;color:#333}.tk p b{font-weight:900;color:var(--ink)}
+/* 商品・取扱品目（あれば入れる） */
+.mn{margin-top:44px;background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.12)}
+.mn img{aspect-ratio:16/9}
+.mn div{padding:20px 18px 22px}
+.mn h3{font-weight:600;font-size:19px;text-align:center;letter-spacing:.06em}
+.mn h3 b{font:500 1.5em/1 var(--nu);color:var(--gd);margin:0 3px}
+.mn ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.mn li{border:1px solid #c9a24e;text-align:center;font:600 14px/1.4 var(--se);padding:9px 2px;color:#3a2a08;background:linear-gradient(180deg,#fffdf4,#fbf3d6)}
+.mn p{font-size:11.5px;color:var(--sub);margin-top:12px;text-align:center}
+
+/* 店舗実績 */
+.js{padding:52px 0 14px;background:linear-gradient(135deg,#fff 0%,#e8ecec 46%,#fff 50%,#edf0f0 100%)}
+.slw{position:relative;max-width:780px;margin:22px auto 0}
+.sl{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}.sl::-webkit-scrollbar{display:none}
+.st{flex:0 0 100%;scroll-snap-align:center;padding:6px 18px 30px}
+.cd{background:#fff;border-radius:6px;box-shadow:0 12px 28px rgba(0,0,0,.18);padding:20px 14px 18px;text-align:center}
+.cd h3{font-size:21px;color:var(--d1)}.cd .pl2{font-size:12.5px;color:var(--sub)}
+.cd figure{margin-top:10px}.cd figcaption{font-size:11.5px;color:var(--sub);text-align:right}
+.cd svg{display:block;width:100%;height:auto}
+.cd dl{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.cd dl div{display:grid;grid-template-columns:auto 1fr;align-items:stretch;border:1px solid var(--d2);border-radius:3px;overflow:hidden}
+.cd dt{background:var(--d2);color:#fff;font-size:11.5px;font-weight:700;line-height:1.35;padding:6px 8px;display:flex;align-items:center}
+.cd dd{font-weight:900;font-size:12px;color:var(--gd);display:flex;align-items:baseline;justify-content:center;gap:1px;padding:2px 4px}.cd dd b{font-size:24px;line-height:1.4}
+.vo{display:grid;grid-template-columns:74px 1fr;gap:12px;align-items:center;text-align:left;margin-top:14px;padding-top:14px;border-top:1px dashed #c3c9c9}
+.vo img{aspect-ratio:1;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px var(--d2)}
+.vo p{font-size:13.5px;line-height:1.7;font-weight:500}.vo span{display:block;font-size:11.5px;color:var(--sub);font-weight:400;margin-top:4px}
+.sn{display:flex;justify-content:center;gap:18px;margin-top:-12px}.sn button{position:relative;width:42px;height:42px;border-radius:50%;border:0;background:#111;color:#fff;cursor:pointer;font-size:0;box-shadow:0 4px 10px rgba(0,0,0,.3)}
+.sn button::after{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;border-right:3px solid #fff;border-top:3px solid #fff;transform:translate(-65%,-50%) rotate(45deg)}
+.sn .pv::after{transform:translate(-35%,-50%) rotate(-135deg)}
+.js .note{text-align:center;padding:14px 18px 0}
+
+/* 流れ */
+.fw{background:linear-gradient(180deg,var(--d2),var(--d1));color:#fff;padding:50px 0 58px;text-align:center;margin-top:44px}
+.fw .en{color:var(--tint)}.fw .pw{margin-top:16px}
+.fw .pill{background:linear-gradient(180deg,var(--d1),var(--d0));font-size:clamp(15px,4.1vw,21px)}.fw .pill::after{border-top-color:var(--d0)}
+.fs{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;margin-top:38px;list-style:none;counter-reset:f}
+.fs li{position:relative;background:#fff;color:var(--ink);border-radius:4px;padding:12px 12px 14px;box-shadow:5px 6px 0 rgba(0,0,0,.2)}
+.fs li::before{counter-increment:f;content:"STEP" counter(f,decimal-leading-zero);display:block;font:500 18px/1.3 var(--nu);color:var(--d2);letter-spacing:.03em}
+.fs li::after{content:"";position:absolute;right:-16px;top:50%;transform:translateY(-50%);border:9px solid transparent;border-left:12px solid #d2aa52;border-right:0}
+.fs li:nth-child(2n)::after{display:none}
+.fs b{display:block;font:600 17px/1.5 var(--se)}.fs span{display:block;font-size:12px;color:var(--sub);line-height:1.6;margin-top:5px;text-align:left}
+
+/* よくある質問 */
+.fq{overflow:hidden;background:#f8f9f9;padding:50px 0 44px}
+.fq::before,.fq::after{content:"";position:absolute;width:280px;height:240px;background:conic-gradient(#dfe3e3 25%,transparent 0 50%,#dfe3e3 0 75%,transparent 0) 0 0/60px 60px;-webkit-mask:radial-gradient(closest-side,#000 25%,transparent);mask:radial-gradient(closest-side,#000 25%,transparent)}
+.fq::before{left:-70px;top:-50px}.fq::after{right:-70px;bottom:-50px}
+.qa{position:relative;z-index:1;max-width:780px;margin:18px auto 0}
+.qa div{padding:22px 0;border-bottom:1px solid #d3d8d8}
+.qa dt,.qa dd{position:relative;padding-left:46px}
+.qa dt{font:600 17.5px/1.65 var(--se);word-break:auto-phrase}.qa dd{margin-top:12px;font-size:14.5px}
+.qa dt::before,.qa dd::before{content:"Q";position:absolute;left:0;top:0;width:32px;height:32px;display:grid;place-items:center;background:var(--d2);color:#fff;font:500 20px/1 var(--nu)}
+.qa dd::before{content:"A";background:#a39079;top:-2px}
+
+/* フォーム */
+.fm{padding:56px 0;background:linear-gradient(#e6eaeb 1px,transparent 1px) 0 0/26px 26px,linear-gradient(90deg,#e6eaeb 1px,transparent 1px) 0 0/26px 26px,#f6f7f8}
+form{background:#fff;border-radius:16px;box-shadow:0 14px 34px rgba(20,40,60,.16);padding:30px 18px 28px;max-width:620px;margin-inline:auto}
+.ft{display:flex;align-items:center;justify-content:center;gap:26px;margin-bottom:24px}
+.ft .bk{font-size:8.4px}
+.ft p{font-size:12.5px;font-weight:700;line-height:1.5}.ft p i{font-style:normal;color:var(--d2)}
+.ft p b{display:block;white-space:nowrap;font-weight:900;font-size:clamp(23px,6.5vw,38px);line-height:1.25;letter-spacing:.04em;color:var(--d2);margin-top:4px}.ft p b+b{color:var(--ink);margin-top:0}
+.ft small{display:block;font-weight:400;font-size:11.5px;color:var(--sub);margin-top:6px}
+.f{display:block;margin-bottom:15px}.f>span,.f legend{display:flex;justify-content:space-between;align-items:center;width:100%;font-weight:700;font-size:14px;color:var(--d2);margin-bottom:5px}
+.f i{font-style:normal;font-size:11.5px;color:var(--red);font-weight:700}
+fieldset{border:0;min-width:0}.rd{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.rd label{display:flex;gap:4px;align-items:center;justify-content:center;white-space:nowrap;border:1px solid #d3d9da;border-radius:10px;padding:11px 2px;font-size:13px;font-weight:700;cursor:pointer;box-shadow:0 2px 5px rgba(0,0,0,.06)}.rd input{accent-color:var(--d2);width:15px;height:15px;margin:0}
+input[type=text],input[type=tel],input[type=email],select{display:block;width:100%;padding:13px 14px;font:400 16px/1.5 "Noto Sans JP",sans-serif;border:1px solid #d3d9da;border-radius:10px;background:#fff;color:var(--ink);box-shadow:0 2px 5px rgba(0,0,0,.06)}
+.sm{position:relative;overflow:hidden;display:block;width:100%;margin-top:22px;padding:16px;border:0;border-radius:10px;background:linear-gradient(180deg,var(--m23),var(--d2));color:#fff;font:900 17px/1.4 "Noto Sans JP",sans-serif;letter-spacing:.12em;cursor:pointer;box-shadow:0 5px 0 var(--d0)}
+.sm:active{transform:translateY(3px);box-shadow:0 2px 0 var(--d0)}
+#msg{min-height:1.9em;margin-top:14px;font-size:13.5px;text-align:center;color:var(--d2);font-weight:700}
+form .nt{text-align:center;margin-top:2px}
+
+/* 会社概要 */
+.ks{padding:50px 0 56px}
+.ks .h2{font-size:24px}
+.ks dl{max-width:620px;margin:22px auto 0;border-top:1px solid #d3d8d8}
+.ks dl div{display:grid;grid-template-columns:104px 1fr;border-bottom:1px solid #d3d8d8;font-size:14.5px}
+.ks dt{background:#eef1f1;font-weight:700;padding:12px 14px}.ks dd{padding:12px 14px}
+footer{background:#0d0f10;color:#a4adb0;font-size:12px;line-height:1.8;padding:28px 0 32px;text-align:center}
+footer b{display:block;color:#fff;font:600 22px/1 var(--nu);letter-spacing:.16em;margin-bottom:10px}
+
+/* 下に固定するボタン */
+.fx{position:fixed;left:50%;bottom:0;transform:translateX(-50%);z-index:30;width:min(640px,100%);display:flex;align-items:center;justify-content:center;gap:12px;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));background:linear-gradient(180deg,#f6e6ab 0%,#dbbb66 44%,#b68a31 100%);border-radius:16px 16px 0 0;box-shadow:0 -4px 18px rgba(0,0,0,.3);text-decoration:none;color:#1d1503;transition:transform .25s}
+.fx.hide{transform:translate(-50%,120%)}
+.fx .bk{font-size:4.6px;margin:-14px 6px 0 2px;display:none}
+.fx .c1{width:52px;height:52px;border-radius:50%;background:#fff;display:grid;place-items:center;text-align:center;font:700 12.5px/1.25 var(--se);flex-shrink:0;box-shadow:inset 0 0 0 1px #b68a31}
+.fx .t small{display:block;font-size:11.5px;font-weight:700;line-height:1.5;letter-spacing:.02em}
+.fx .t b{display:block;font-weight:900;font-size:20px;line-height:1.35;letter-spacing:.14em;white-space:nowrap}
+
+@media(min-width:420px){.fx .bk{display:block}}
+@media(min-width:600px){
+.ck{grid-template-columns:1fr 1fr;max-width:780px;margin-inline:auto}
+.fs{grid-template-columns:repeat(3,1fr)}.fs li:nth-child(2n)::after{display:block}.fs li:nth-child(3n)::after{display:none}
+.kk .ph img{aspect-ratio:16/7}
+.mn{display:grid;grid-template-columns:1fr 1fr;align-items:center}.mn img{height:100%;aspect-ratio:auto}
+.ucs{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;align-items:start}
+}
+@media(min-width:980px){
+body{font-size:16px}
+.fvi{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:25% 1fr 30%;align-items:start;padding:30px 0 46px;min-height:590px}
+.pl{display:block;position:relative;height:470px}
+.pl .a{left:0;top:6px;width:100%;height:230px;--k:26%}
+.pl .b{left:30%;top:196px;width:66%;height:150px;--k:24%}
+.pl .c{left:4%;top:322px;width:50%;height:124px;--k:24%}
+.fc{margin:52px -64px 0;padding:0}
+.bd{padding:26px 11% 84px;clip-path:polygon(9% 0,100% 0,91% 100%,0 100%)}
+.lg{font-size:12.5px}h1 .ct{font-size:23px}h1 .ct b{font-size:92px}
+h1 .gt{font-size:min(var(--h1p,52px),4.2vw)}.ld{font-size:17px}
+.md{gap:12px;margin-top:-56px}.m{font-size:12px}.m b{font-size:26px}
+.fc .cta{margin-top:30px;width:330px;font-size:19px}
+.pr{height:510px;order:3}
+.pr .a{left:2%;top:0;width:106%;height:440px;--k:22%}.pr .a img{object-position:var(--hx,72%) 50%}
+.pr .bk{display:block;position:absolute;left:-13%;bottom:-128px;z-index:6}
+.hito{top:auto;bottom:0;right:-4px;height:min(560px,45vw);z-index:5;filter:drop-shadow(0 14px 22px rgba(0,0,0,.3))}
+.ny{padding:74px 0 26px}.ck{gap:18px 22px;margin-top:36px}.ck li{padding:20px 18px 20px 58px;font-size:16px}.ck b{font-size:18px}
+.tn{margin-top:60px}
+.kk{padding:64px 0 0;min-height:640px}
+.kk .w{position:relative;z-index:1}.kk .tx{max-width:500px;margin:0 auto 0 8%;padding-bottom:90px}
+.ls{font-size:16px;margin-top:40px;line-height:2.1}.ls b{font-size:18px}
+.kk .ph{position:absolute;right:0;top:214px;bottom:0;width:46%;margin:0;clip-path:polygon(34% 0,100% 0,100% 100%,0 100%)}.kk .ph img{height:100%;aspect-ratio:auto}
+.rs{overflow:hidden;padding-top:10px}
+.r{display:grid;grid-template-columns:340px 1fr;gap:0 52px;align-items:center;width:min(1060px,90vw);margin:70px auto 0 0;padding:0 64px 0 max(18px,calc((100vw - 960px)/2))}
+.r img{position:static;width:100%;margin:-36px 0 34px;border-radius:18px 4px 4px 4px}
+.r .b{padding:34px 0 38px}.no{position:static}.no b{font-size:76px}.no span{font-size:18px;margin-bottom:12px}
+.r h3{font-size:28px;margin-top:10px}.r p{font-size:15px}
+.r:nth-child(even){grid-template-columns:1fr 340px;margin:70px 0 0 auto;padding:0 max(18px,calc((100vw - 960px)/2)) 0 64px}.r:nth-child(even) img{order:2;border-radius:4px 18px 4px 4px}
+.mid{padding-top:50px}
+.sk{padding:60px 0 84px}
+.bx{padding:60px 44px 34px;display:grid;grid-template-columns:1fr 1.05fr;gap:6px 44px;align-items:center;max-width:860px;margin-inline:auto}
+.bx h3,.cap{grid-column:1/-1}.kp{margin-top:14px;gap:14px}.kp div{grid-template-columns:128px 1fr}.kp dt{font-size:15px}.kp dd b{font-size:40px}.ch{margin-top:14px}
+.uc{max-width:640px;margin:34px auto 0}.ucs{max-width:860px;margin-inline:auto}.ucs .uc{max-width:none}
+.sp{padding:84px 0 90px}
+.sg{grid-template-columns:repeat(3,1fr);gap:30px;margin-top:64px}
+.sg article+article::before{left:-22px;top:50%;transform:translateY(-50%);border:11px solid transparent;border-left:14px solid #c9a24e;border-right:0}
+.br{padding:84px 0}.bw{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.bc{height:400px;margin:0}.bc .a{left:-14%;top:0;width:100%;height:290px}.bc .b{left:auto;right:-4%;top:40px;width:46%;height:150px}.bc .c{right:8%;top:236px;width:44%;height:146px}
+.bt{margin-top:0}.bt p{font-size:15px}
+.tk{grid-template-columns:repeat(3,1fr);gap:26px;margin-top:70px}
+.mn{margin-top:56px}.mn div{padding:30px 34px}.mn h3{font-size:22px}.mn li{font-size:15px;padding:11px 2px}
+.js{padding:80px 0 20px}.cd{padding:30px 40px 28px}.cd h3{font-size:25px}.cd dd b{font-size:30px}.cd dt{font-size:13px;padding:6px 12px}.vo{grid-template-columns:90px 1fr;gap:18px}.vo p{font-size:15px}
+.st{padding:6px 62px 34px}.sn{display:block;margin:0}.sn button{position:absolute;top:44%}.sn .pv{left:0}.sn .nx{right:0}
+.fw{padding:74px 0 84px;margin-top:64px}.fs{gap:22px 28px;max-width:760px;margin:46px auto 0}.fs li{padding:18px 16px 18px}.fs b{font-size:21px}.fs li::before{font-size:22px}.fs span{font-size:13px}
+.fq{padding:74px 0 60px}.qa dt{font-size:20px}.qa dd{font-size:15px}
+.fm{padding:80px 0}form{padding:44px 48px 40px}.ft{gap:44px}.ft .bk{font-size:12px}.ft p{font-size:14px}.rd label{font-size:15px}
+.fx{gap:16px;padding:8px 22px}.fx .bk{font-size:5.4px}.fx .t b{font-size:23px}.fx .c1{width:58px;height:58px;font-size:13.5px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style></head><body id="top">
+<div class="smp"><span>見本です。ブランド・会社・数字はすべて架空で、写真は生成AIで作ったイメージです</span></div>
+
+<header class="fv"><div class="fvi">
+  <div class="pl" aria-hidden="true">
+    <span class="pg a"><i><img src="img/gaikan.webp" width="1400" height="935" alt=""></i></span>
+    <span class="pg b"><i><img src="img/r1.webp" width="1400" height="935" alt=""></i></span>
+    <span class="pg c"><i><img src="img/r3.webp" width="1400" height="935" alt=""></i></span>
+  </div>
+  <div class="pr">
+    <span class="pg a"><i><img src="img/hero.webp" width="1400" height="935" alt="査定のカウンターと椅子が2脚ある、明るく落ち着いた買取店の店内"></i></span>
+    <span class="bk" aria-hidden="true"><span class="p2"></span><span class="p1"><img src="img/r1.webp" width="1400" height="935" alt=""><b>めきき堂</b><em>フランチャイズ<br>加盟のご案内</em><u>収益モデル・開業費用</u></span><span class="fr">無料</span></span>
+  </div>
+  <img class="hito" src="img/hito.webp" width="900" height="1279" alt="加盟企業の担当者と査定スタッフのイメージ（生成AIで作った架空の人物）">
+  <div class="fc">
+    <div class="bd">
+      <p class="lg"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="10"/><path d="M25 25l10 10M12 17l4 4 7-8"/></svg><b>めきき堂</b><span>買取専門店<br>フランチャイズ加盟店募集</span></p>
+      <h1><span class="ct">全国<b>64</b>店舗</span><span class="gt">在庫を持たない買取店</span></h1>
+      <p class="ld">買い取った品は<b>本部が全量を買取</b><br>加盟企業の<b>8割</b>が異業種から参入</p>
+    </div>
+    <div class="md">
+      <div class="m">1件あたり<br>粗利<b>2.1<small>万円</small></b></div>
+      <div class="m">店舗の<br>広さ<b>10<small>坪〜</small></b></div>
+      <div class="m">開業前の<br>研修<b>30<small>日間</small></b></div>
+      <div class="m">異業種<br>からの加盟<b>8<small>割</small></b></div>
+    </div>
+    <a class="cta" id="fvbtn" href="#shiryo"><span>資料請求はこちら</span><span class="ar">›</span></a>
+    <p class="nt">※ 数字は架空の値、人物は生成AIのイメージです</p>
+  </div>
+</div></header>
+
+<main>
+<section class="ny">
+  <div class="w">
+    <h2 class="h2">こんなお悩み、<br>ありませんか？</h2>
+    <ul class="ck">
+      <li>本業の先行きを考えると、<b>もう1本の収益の柱がほしい</b></li>
+      <li>新規事業に、<b>在庫や設備の大きな投資はかけられない</b></li>
+      <li>専門知識がなく、<b>査定を任せられる人がいない</b></li>
+      <li>景気の波を受けにくい、<b>長く続く事業を選びたい</b></li>
+    </ul>
+    <p class="tn">専門知識も、在庫もいらない。<br>始められる仕組みがあります</p>
+    <svg class="cv" viewBox="0 0 44 58" aria-hidden="true"><path d="M2 2l20 12L42 2v9L22 23 2 11zM2 20l20 12 20-12v9L22 41 2 29zM2 38l20 12 20-12v9L22 59 2 47z"/></svg>
+  </div>
+</section>
+
+<section class="kk">
+  <div class="w">
+    <h2 class="h2">その不安、<br><em>めきき堂の仕組み</em>でなくせます</h2>
+    <div class="tx"><p class="ls"><span>めきき堂は、法人の新規事業として始められる</span><b>「在庫を持たない」買取専門店。</b><span>店で買い取った品は、</span><b>本部がすべて買い取ります。</b><span>値段を決める査定は、</span><b>本部の鑑定士がオンラインで支えます。</b></p></div>
+  </div>
+  <div class="ph"><img src="img/kk.webp" width="1400" height="935" loading="lazy" alt="窓ぎわの丸いテーブルに、グラフを映したタブレットとコーヒーが置かれている"></div>
+</section>
+
+<section class="ry" id="riyu">
+  <div class="pw"><h2 class="pill">選ばれる<b>3</b>つの理由</h2></div>
+  <div class="rs">
+    <article class="r"><img src="img/r1.webp" width="1400" height="935" loading="lazy" alt="黒いトレーに並んだ金のネックレスと指輪を、手袋をした手が確かめている"><div class="b"><p class="no"><span>理由</span><b>01</b></p><h3>在庫ゼロ。買い取った品は本部が全量を買取</h3><p>買い取った品は、週2回の集荷で本部へ。<b>売れ残りや相場の下落を、加盟店が抱えません。</b></p><small>※ モデル店舗の開業資金は1,150万円（見本用の架空の値）</small></div></article>
+    <article class="r"><img src="img/r2.webp" width="1400" height="935" loading="lazy" alt="査定のカウンターで、手袋をした手が革のバッグを確かめている"><div class="b"><p class="no"><span>理由</span><b>02</b></p><h3>査定は本部の鑑定士がオンラインで支援</h3><p>店のカメラで品物を映すと、本部の鑑定士が<b>その場で真贋と買取価格を伝えます。</b>経験のないスタッフも、鑑定士と一緒に接客できます。</p></div></article>
+    <article class="r"><img src="img/r3.webp" width="1400" height="935" loading="lazy" alt="手袋をした手が、ルーペで腕時計を確かめている"><div class="b"><p class="no"><span>理由</span><b>03</b></p><h3>10坪・3名から。本業の人員で始められる</h3><p>広い売り場も、大きな設備もいりません。<b>10坪の店舗と、店長1名・スタッフ2名</b>で運営します。本業の社員の配置転換で始めた加盟企業もあります。</p></div></article>
+  </div>
+  <div class="mid"><a class="cta" href="#shiryo"><span>資料請求はこちら</span><span class="ar">›</span></a></div>
+</section>
+
+<section class="sk" id="shueki">
+  <div class="w">
+    <div class="bx">
+      <h3>モデル店舗の平均収益</h3>
+      <p class="cap">開業2年目・10坪・月130件の例（見本用の架空の値）</p>
+      <dl class="kp">
+        <div><dt>月の粗利</dt><dd><b>273</b>万円</dd></div>
+        <div><dt>月の営業利益</dt><dd><b>88</b>万円</dd></div>
+        <div><dt>損益分岐</dt><dd>月<b>89</b>件</dd></div>
+        <div><dt>投資の回収</dt><dd>約<b>14</b>か月</dd></div>
+      </dl>
+      <figure class="ch">
+        <figcaption>開業から12か月の、月の買取件数の伸び（件）</figcaption>
+        <svg id="mc" viewBox="0 0 340 236" data-v="48,62,76,88,97,105,112,118,123,127,129,130" data-max="150" data-be="89" data-bel="損益分岐 月89件" data-x="開業からの月数" role="img" aria-label="開業1か月目の48件から、12か月目の130件まで伸びる棒グラフ。5か月目に損益分岐の89件を超える"></svg>
+      </figure>
+    </div>
+
+    <div class="uc">
+      <h4>月の収支の内訳（2年目の平均）</h4>
+      <table>
+        <tr class="g"><th>売上（本部への売却額）</th><td>689万円</td><td class="p">100%</td></tr>
+        <tr><th>買取の代金</th><td>416万円</td><td class="p">60.4%</td></tr>
+        <tr class="g"><th>粗利</th><td>273万円</td><td class="p">39.6%</td></tr>
+        <tr><th>人件費（店長1名・スタッフ2名）</th><td>70万円</td><td class="p">10.2%</td></tr>
+        <tr><th>家賃</th><td>35万円</td><td class="p">5.1%</td></tr>
+        <tr><th>広告費</th><td>40万円</td><td class="p">5.8%</td></tr>
+        <tr><th>ロイヤリティ（定額）</th><td>22万円</td><td class="p">3.2%</td></tr>
+        <tr><th>水道光熱費・通信費ほか</th><td>18万円</td><td class="p">2.6%</td></tr>
+        <tr class="t"><th>営業利益</th><td>88万円</td><td class="p">12.8%</td></tr>
+      </table>
+      <p class="note">※ 1件あたりの売却額5.3万円、粗利2.1万円、月130件の計算です。</p>
+    </div>
+
+    <div class="uc">
+      <h4>買取件数ごとの収支</h4>
+      <table class="c3">
+        <thead><tr><th>月の買取件数</th><th>100件</th><th class="on">130件</th><th>160件</th></tr></thead>
+        <tr><th>月の粗利</th><td>210万円</td><td class="on">273万円</td><td>336万円</td></tr>
+        <tr><th>月の営業利益</th><td><b>25</b>万円</td><td class="on"><b>88</b>万円</td><td><b>151</b>万円</td></tr>
+        <tr><th>投資の回収</th><td>約46か月</td><td class="on">約14か月</td><td>約8か月</td></tr>
+      </table>
+      <p class="note"><b>投資の回収 ＝ 開業資金1,150万円 ÷ 月の営業利益</b>月数は切り上げています。買取件数が月89件を下回ると、赤字になります。</p>
+    </div>
+
+    <div class="ucs">
+      <div class="uc">
+        <h4>開業資金の内訳</h4>
+        <table>
+          <tr><th>加盟金</th><td>300万円</td></tr>
+          <tr><th>保証金（解約時に返還）</th><td>100万円</td></tr>
+          <tr><th>研修費</th><td>50万円</td></tr>
+          <tr><th>内装工事</th><td>450万円</td></tr>
+          <tr><th>什器・査定の機器</th><td>150万円</td></tr>
+          <tr><th>開業時の広告</th><td>100万円</td></tr>
+          <tr class="t"><th>合計（税別）</th><td>1,150万円</td></tr>
+        </table>
+        <p class="note">※ このほかに、物件の取得費と、買取の資金を含む運転資金500万円ほどが必要です。</p>
+      </div>
+      <div class="uc">
+        <h4>加盟の条件</h4>
+        <table class="kv">
+          <tr><th>ロイヤリティ</th><td class="l">月額22万円（定額）</td></tr>
+          <tr><th>契約期間</th><td class="l">5年（更新料50万円）</td></tr>
+          <tr><th>中途解約</th><td class="l">6か月前までの通知と、解約金132万円</td></tr>
+          <tr><th>商圏</th><td class="l">人口10万人につき1店舗まで</td></tr>
+          <tr><th>必要な許可</th><td class="l">古物商許可（加盟企業が取得）</td></tr>
+        </table>
+        <p class="note">※ 見本用の架空の値で、実在の店舗の実績ではありません。実際の募集ページでは、数字の出どころ（対象の店舗数と期間）を必ず書き、売上や利益を約束する表現は使いません。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sp" id="support">
+  <div class="w">
+    <div class="pw"><p class="pill s">査定の経験が<b>ゼロ</b>の人員で開業できる</p></div>
+    <h2 class="h2">本部の機能を使って<br><b>新規事業を立ち上げる</b></h2>
+    <div class="sg">
+      <article><h3>契約前</h3><ul><li>出店候補地の商圏調査</li><li>物件の候補出しと内見の同行</li><li>店舗ごとの収支シミュレーション</li><li>既存店の見学と加盟企業との面談</li></ul></article>
+      <article><h3>開業前</h3><ul><li>古物商許可の申請手順のご案内</li><li>30日間の研修<small>査定の基本・接客・法令</small></li><li>内装と査定の機器の手配</li><li>店長・スタッフの採用の支援</li><li>開業時の広告の出稿</li></ul></article>
+      <article><h3>開業後</h3><ul><li>鑑定士によるオンライン査定</li><li>週2回の集荷と代金の精算</li><li>月1回の数字の面談</li><li>広告の運用と見直し</li><li>相場の情報を毎朝配信</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="br">
+  <div class="w">
+    <div class="bw">
+      <div class="bc" aria-hidden="true">
+        <span class="pg a"><i><img src="img/gaikan.webp" width="1400" height="935" loading="lazy" alt=""></i></span>
+        <span class="pg b"><i><img src="img/r1.webp" width="1400" height="935" loading="lazy" alt=""></i></span>
+        <span class="pg c"><i><img src="img/hero.webp" width="1400" height="935" loading="lazy" alt=""></i></span>
+      </div>
+      <div class="bt">
+        <p class="bl"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="10"/><path d="M25 25l10 10M12 17l4 4 7-8"/></svg><span><b>めきき堂</b><span>買取専門店</span></span></p>
+        <h2>全国に64店舗を展開する<br>買取専門店<br><b>めきき堂</b>とは？</h2>
+        <p><b>貴金属・ブランド品・時計を、目の前で査定して買い取る専門店。</b>駅前や商業施設の10坪前後の店舗に、近くにお住まいの方が品物を持ち込みます。買い取った品は、本部がすべて引き取ります。</p>
+      </div>
+    </div>
+    <div class="tk">
+      <article><span class="tg">特徴<b>01</b></span><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l7 5"/></svg><h3>査定は目の前で<br>最短10分</h3><p>品物を預からず、お客さまの目の前で査定します。<b>金額に納得いただいてから</b>、その場でお支払いします。</p></article>
+      <article><span class="tg">特徴<b>02</b></span><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 10h20l8 10-18 20L6 20z"/><path d="M6 20h36M18 10l-4 10 10 20 10-20-4-10"/></svg><h3>貴金属・ブランド品・<br>時計の3本柱</h3><p>金の相場が動いても、<b>3つの品目で買取件数を支えます。</b>品目ごとの相場は、毎朝本部から届きます。</p></article>
+      <article><span class="tg">特徴<b>03</b></span><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 40V18l14-10 14 10v22"/><path d="M19 40V27h10v13M6 40h36"/></svg><h3>駅前・商業施設の<br>10坪で出店</h3><p>売り場も倉庫もいりません。<b>査定のカウンターと個室1つ</b>で店になります。</p></article>
+    </div>
+    <div class="mn">
+      <img src="img/gaikan.webp" width="1400" height="935" loading="lazy" alt="ガラス張りの明るい買取店の外観">
+      <div>
+        <h3>取り扱う品目<b>9</b>種</h3>
+        <ul><li>金・プラチナ</li><li>ダイヤモンド</li><li>ブランドバッグ</li><li>腕時計</li><li>財布・小物</li><li>金貨・記念硬貨</li><li>切手・古銭</li><li>骨董・茶道具</li><li>お酒</li></ul>
+        <p>品目ごとの査定の基準は、研修とマニュアルで共有します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="js">
+  <div class="w"><span class="en">Results</span><h2 class="h2">加盟店の実績</h2><p class="sb">立地のちがう3店舗の、直近12か月の粗利です</p></div>
+  <div class="slw">
+    <div class="sl" id="sl">
+      <article class="st"><div class="cd"><h3>駅前の路面店</h3><p class="pl2">神奈川県｜駅から徒歩2分・1階・10坪</p><figure><figcaption>月の粗利（万円）</figcaption><svg viewBox="0 0 330 168" data-max="300" data-v="228,240,247,258,266,275,262,271,279,285,289,296" role="img" aria-label="直近12か月の月の粗利。228万円から296万円のあいだで推移"></svg></figure><dl><div><dt>月の粗利<br>（平均）</dt><dd><b>266</b>万円</dd></div><div><dt>月の<br>買取件数</dt><dd><b>127</b>件</dd></div></dl><div class="vo"><img src="img/gaikan.webp" width="1400" height="935" loading="lazy" alt="ガラス張りの店の外観"><p>「不動産の店舗の一角で始めました。来店された方から、本業のご相談もいただいています」<span>加盟企業｜不動産業・社員30名</span></p></div></div></article>
+      <article class="st"><div class="cd"><h3>商業施設の店</h3><p class="pl2">埼玉県｜ショッピングセンター1階・8坪</p><figure><figcaption>月の粗利（万円）</figcaption><svg viewBox="0 0 330 168" data-max="300" data-v="201,212,220,229,236,243,231,238,246,251,255,262" role="img" aria-label="直近12か月の月の粗利。201万円から262万円のあいだで推移"></svg></figure><dl><div><dt>月の粗利<br>（平均）</dt><dd><b>235</b>万円</dd></div><div><dt>月の<br>買取件数</dt><dd><b>112</b>件</dd></div></dl><div class="vo"><img src="img/hero.webp" width="1400" height="935" loading="lazy" alt="査定のカウンターがある店内"><p>「飲食の社員2名を配置転換しました。査定は本部の鑑定士と一緒に進めるので、接客に集中できます」<span>加盟企業｜飲食業・社員45名</span></p></div></div></article>
+      <article class="st"><div class="cd"><h3>郊外の大通り沿いの店</h3><p class="pl2">静岡県｜大通り沿い・1階・12坪・駐車場あり</p><figure><figcaption>月の粗利（万円）</figcaption><svg viewBox="0 0 330 168" data-max="300" data-v="186,198,207,215,223,231,219,226,233,238,243,249" role="img" aria-label="直近12か月の月の粗利。186万円から249万円のあいだで推移"></svg></figure><dl><div><dt>月の粗利<br>（平均）</dt><dd><b>222</b>万円</dd></div><div><dt>月の<br>買取件数</dt><dd><b>106</b>件</dd></div></dl><div class="vo"><img src="img/kk.webp" width="1400" height="935" loading="lazy" alt="窓ぎわの面談用のテーブル"><p>「2店舗目を準備しています。在庫を抱えないので、資金繰りの見通しが立てやすい事業です」<span>加盟企業｜運送業・社員60名</span></p></div></div></article>
+    </div>
+    <div class="sn"><button class="pv" type="button" aria-label="前の店舗">前へ</button><button class="nx" type="button" aria-label="次の店舗">次へ</button></div>
+  </div>
+  <p class="note">※ 店舗、数字、加盟企業の言葉は、見本用に作った架空のものです</p>
+  <div class="mid s"><a class="cta" href="#shiryo"><span>資料請求はこちら</span><span class="ar">›</span></a></div>
+</section>
+
+<section class="fw" id="nagare">
+  <div class="w">
+    <span class="en">Flow</span><h2 class="h2">開業までの流れ</h2>
+    <div class="pw"><p class="pill">資料請求から<b>平均5か月</b>で開業</p></div>
+    <ol class="fs">
+      <li><b>資料請求</b><span>収益モデルと費用の資料を、メールでお送りします。</span></li>
+      <li><b>個別説明会</b><span>オンラインか本部で1社ずつ。既存店も見学できます。</span></li>
+      <li><b>商圏調査・<br>物件選び</b><span>候補地の数字を出し、物件を一緒に見て回ります。</span></li>
+      <li><b>加盟契約</b><span>契約の前に、開示書面で条件をすべて説明します。</span></li>
+      <li><b>許可申請・<br>研修・内装</b><span>古物商許可の申請と並行して、研修と工事を進めます。</span></li>
+      <li><b>店舗開業</b><span>開業の日から、鑑定士がオンラインで査定を支えます。</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="fq" id="faq">
+  <div class="w">
+    <span class="en">FAQ</span><h2 class="h2">よくあるご質問</h2>
+    <dl class="qa">
+      <div><dt>買取や査定の経験がなくても、加盟できますか？</dt><dd>できます。加盟52社のうち42社が、異業種からの参入です。査定は本部の鑑定士がオンラインで支え、開業前に30日間の研修があります。</dd></div>
+      <div><dt>買い取った品が、売れ残ることはありませんか？</dt><dd>加盟店が買い取った品は、本部が全量を買い取ります。本部の買取価格は、査定のときに鑑定士がお伝えした金額です。</dd></div>
+      <div><dt>開業までに、いくら必要ですか？</dt><dd>10坪のモデル店舗で1,150万円（税別）が目安です。このほかに、物件の取得費と、買取の資金を含む運転資金500万円ほどが必要です。</dd></div>
+      <div><dt>必要な許可はありますか？</dt><dd>古物商許可が必要で、加盟企業の名義で取得します。申請の手順は本部がご案内します。</dd></div>
+      <div><dt>売上や利益の保証はありますか？</dt><dd>ありません。月1回の面談で買取件数と広告の数字を見て、次の打ち手を一緒に決めます。</dd></div>
+      <div><dt>契約の期間と、途中でやめるときの条件は？</dt><dd>契約期間は5年で、更新料は50万円です。中途解約には、6か月前までの通知と解約金132万円が必要です。契約の前にお渡しする開示書面で、1つずつ説明します。</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="fm" id="shiryo">
+  <div class="w">
+    <form id="fm" data-mihon novalidate>
+      <div class="ft">
+        <span class="bk" aria-hidden="true"><span class="p2"></span><span class="p1"><img src="img/r1.webp" width="1400" height="935" loading="lazy" alt=""><b>めきき堂</b><em>フランチャイズ<br>加盟のご案内</em><u>収益モデル・開業費用</u></span><span class="fr">無料</span></span>
+        <p><i>収益モデル・開業資金</i>は<b>無料の資料で</b><b>お届けします</b><small>入力は約1分。※は必須です</small></p>
+      </div>
+      <label class="f"><span>会社名 <i>※必須</i></span><input type="text" autocomplete="off" placeholder="例）株式会社サンプル"></label>
+      <label class="f"><span>ご担当者名 <i>※必須</i></span><input type="text" autocomplete="off" placeholder="例）見本 太郎"></label>
+      <label class="f"><span>電話番号 <i>※必須</i></span><input type="tel" autocomplete="off" inputmode="tel" placeholder="例）0300000000"></label>
+      <label class="f"><span>メールアドレス <i>※必須</i></span><input type="email" autocomplete="off" placeholder="例）sample@example.com"></label>
+      <label class="f"><span>出店を考えている地域</span><select><option>まだ決めていない</option><option>北海道・東北</option><option>関東</option><option>中部</option><option>近畿</option><option>中国・四国</option><option>九州・沖縄</option></select></label>
+      <button class="sm" type="submit">この内容で資料を請求する</button>
+      <p id="msg" role="status"></p>
+      <p class="nt">これは見本のページです。入力した内容は、どこにも送られません。</p>
+    </form>
+  </div>
+</section>
+
+<section class="ks">
+  <div class="w">
+    <h2 class="h2">会社概要</h2>
+    <dl>
+      <div><dt>会社名</dt><dd>株式会社めきき堂（架空の会社です）</dd></div>
+      <div><dt>設立</dt><dd>2014年9月</dd></div>
+      <div><dt>事業内容</dt><dd>買取専門店「めきき堂」の運営、フランチャイズ本部の運営、古物の卸売</dd></div>
+      <div><dt>店舗数</dt><dd>64店舗（直営12・加盟52）</dd></div>
+      <div><dt>所在地</dt><dd>東京都（見本のため、住所はありません）</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer><div class="w"><b>めきき堂</b>このページは制作見本です。実在の企業・店舗・人物とは関係ありません。<br>数字はすべて架空の値で、写真は生成AIで作ったイメージです。</div></footer>
+
+<a class="fx hide" id="fx" href="#shiryo"><span class="bk" aria-hidden="true"><span class="p2"></span><span class="p1"><img src="img/r1.webp" width="1400" height="935" loading="lazy" alt=""><b>めきき堂</b><em>フランチャイズ<br>加盟のご案内</em><u>収益モデル・開業費用</u></span></span><span class="c1">簡単<br>1分</span><span class="t"><small>＼ 収支の内訳まで、資料でくわしく ／</small><b>資料請求はこちら ▶</b></span></a>
+
+<script>
+(function(){
+  var ns='http://www.w3.org/2000/svg',ff='Noto Sans JP,sans-serif',cs=getComputedStyle(document.documentElement);
+  function c(n){return cs.getPropertyValue(n).trim();}
+  function el(p,n,a){var e=document.createElementNS(ns,n);for(var k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+  function tx(p,x,y,str,fill,size,bold,anchor,fam){var t=el(p,'text',{x:x,y:y,'text-anchor':anchor||'middle',fill:fill,'font-size':size,'font-family':fam||ff});if(bold)t.setAttribute('font-weight','700');t.textContent=str;return t;}
+  var tint=c('--tint'),d1=c('--d1'),d2=c('--d2'),d3=c('--d3'),pale=c('--pale');
+
+  // モデル店舗のグラフ（損益分岐を超えた月は金色）。data-v=12か月の値 data-max=目盛りの上限 data-be=損益分岐 data-bel=その表示 data-x=横軸の名前
+  var mc=document.getElementById('mc');
+  if(mc){
+    var v=mc.dataset.v.split(',').map(Number),max=+mc.dataset.max,be=+mc.dataset.be,k=150/max;
+    var df=el(mc,'defs',{}),gb=el(df,'linearGradient',{id:'gb',x1:0,y1:0,x2:0,y2:1});
+    el(gb,'stop',{offset:0,'stop-color':pale});el(gb,'stop',{offset:1,'stop-color':d3,'stop-opacity':.55});
+    var gg=el(df,'linearGradient',{id:'gg',x1:0,y1:0,x2:0,y2:1});
+    el(gg,'stop',{offset:0,'stop-color':'#fdf1bd'});el(gg,'stop',{offset:1,'stop-color':'#b98d34'});
+    var mk=el(df,'marker',{id:'ah',viewBox:'0 0 10 10',refX:6,refY:5,markerWidth:8,markerHeight:8,orient:'auto'});
+    el(mk,'path',{d:'M0 0L10 5L0 10z',fill:'#fff'});
+    [0,1,2,3].forEach(function(i){var y=196-i*50;el(mc,'line',{x1:30,y1:y,x2:338,y2:y,stroke:'rgba(255,255,255,.16)','stroke-width':1});tx(mc,25,y+4,Math.round(max/3*i),tint,12.5,false,'end');});
+    v.forEach(function(n,i){
+      var x=36+i*25.3,h=n*k,on=n>=be;
+      el(mc,'rect',{x:x,y:196-h,width:17,height:h,rx:1.5,fill:on?'url(#gg)':'url(#gb)',stroke:on?'rgba(255,246,200,.7)':'rgba(255,255,255,.5)','stroke-width':.8});
+      tx(mc,x+8.5,214,i+1,tint,12.5);
+    });
+    tx(mc,184,232,mc.dataset.x,tint,12);
+    var by=196-be*k;
+    el(mc,'line',{x1:30,y1:by,x2:338,y2:by,stroke:'#f0dc9c','stroke-width':1.2,'stroke-dasharray':'5 4'});
+    var y0=196-v[0]*k-16,y1=196-v[v.length-1]*k-14;
+    // 損益分岐の表示は、線の上か下の空いている側に置く
+    // 損益分岐の表示は左上に置き、棒に重なっても読めるよう濃い色でふちどる
+    var bl=tx(mc,36,by-8,mc.dataset.bel,'#f0dc9c',13,true,'start');
+    bl.setAttribute('stroke',c('--d0'));bl.setAttribute('stroke-width',4);bl.setAttribute('stroke-linejoin','round');bl.setAttribute('paint-order','stroke');
+    el(mc,'path',{d:'M42 '+y0+'C112 '+(y0-26)+' 196 '+(y1+6)+' 322 '+y1,fill:'none',stroke:'#fff','stroke-width':2.4,'stroke-linecap':'round','marker-end':'url(#ah)'});
+  }
+
+  // 店舗ごとの12か月のグラフ。data-v=値 data-max=目盛りの上限
+  [].forEach.call(document.querySelectorAll('.cd svg'),function(s,i){
+    var max=+(s.dataset.max||300),k=90/max,d=el(s,'defs',{}),lg=el(d,'linearGradient',{id:'sg'+i,x1:0,y1:0,x2:0,y2:1});
+    el(lg,'stop',{offset:0,'stop-color':d3});el(lg,'stop',{offset:1,'stop-color':d1});
+    [1,2,3].forEach(function(j){var t=Math.round(max/3*j),y=140-t*k;el(s,'line',{x1:30,y1:y,x2:328,y2:y,stroke:'#dfe4e4','stroke-width':1});tx(s,26,y+4,t,'#6f797c',10.8,false,'end');});
+    el(s,'line',{x1:30,y1:140,x2:328,y2:140,stroke:'#9aa3a6','stroke-width':1});
+    s.dataset.v.split(',').forEach(function(n,j){
+      n=+n;var x=36+j*24.6,h=n*k;
+      el(s,'rect',{x:x,y:140-h,width:16,height:h,fill:'url(#sg'+i+')'});
+      tx(s,x+8,140-h-4,n,d1,10.8,true,'middle','Noto Serif JP,serif');
+      tx(s,x+8,154,j+1,'#6f797c',10.8);
+    });
+    tx(s,179,167,'か月目','#6f797c',10.5);
+  });
+
+  // 店舗の横送り
+  var sl=document.getElementById('sl');
+  if(sl){
+    var go=function(d){sl.scrollBy({left:d*sl.clientWidth,behavior:'smooth'});};
+    document.querySelector('.pv').addEventListener('click',function(){go(-1)});
+    document.querySelector('.nx').addEventListener('click',function(){go(1)});
+  }
+
+  // 見本なのでフォームは送信しない（実案件ではここを送信処理に替える）
+  var fm=document.getElementById('fm');
+  if(fm&&fm.hasAttribute('data-mihon'))fm.addEventListener('submit',function(e){e.preventDefault();document.getElementById('msg').textContent='見本のため、送信されません。実際のページでは、ここで資料をお送りします。';});
+
+  // 最初の画面のボタンか、フォームが見えている間は、下の固定ボタンを隠す
+  var fx=document.getElementById('fx'),seen={};
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.id]=e.isIntersecting;});fx.classList.toggle('hide',!!(seen.fvbtn||seen.shiryo));},{threshold:.05});
+    io.observe(document.getElementById('fvbtn'));io.observe(document.getElementById('shiryo'));
+  }else{fx.classList.remove('hide');}
+})();
+</script>
+</body></html>
