@@ -17,10 +17,16 @@
 .lp-fv figure > a { display: block; }
 .lp-sub { margin: 48px 0 20px; font-weight: 700; }
 
+/* 最初の画面：対象・用意するもの・料金 */
+.lp-points { margin-top: 24px; border-top: 1px solid var(--line); }
+.lp-points li { display: grid; grid-template-columns: 148px minmax(0, 1fr); gap: 8px; padding: 10px 4px; border-bottom: 1px solid var(--line); font-size: 15px; line-height: 1.7; }
+.lp-points b { font-weight: 700; }
+.disc + .disc { margin-top: 16px; }
+
 /* 選ばれる理由：番号つきの一覧 */
 .lp-why { border-top: 1px solid var(--ink); }
-.lp-why li { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 8px; padding: 24px 8px; border-bottom: 1px solid var(--line); }
-.lp-why .n { font-family: "Noto Serif JP", serif; font-size: 28px; font-weight: 600; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.lp-why li { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 8px; padding: 24px 8px; border-bottom: 1px solid var(--line); }
+.lp-why .n { font-size: 18px; font-weight: 700; line-height: 1.6; font-variant-numeric: tabular-nums; }
 .lp-why h3 { font-size: 18px; font-weight: 700; line-height: 1.6; }
 .lp-why p { margin-top: 6px; max-width: 800px; }
 .lp-why a, .disc a { text-decoration: underline; text-underline-offset: 4px; }
@@ -35,5 +41,6 @@
   .hero--sub .hero-inner:has(.lp-hero) { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 720px) {
+  .lp-points li { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .lp-shots { grid-template-columns: repeat(3, 72%); gap: 16px; overflow-x: auto; margin-right: -16px; padding-right: 16px; }
 }
