@@ -29,8 +29,7 @@
 .lp-why .n { font-size: 18px; font-weight: 700; line-height: 1.6; font-variant-numeric: tabular-nums; }
 .lp-why h3 { font-size: 18px; font-weight: 700; line-height: 1.6; }
 .lp-why p { margin-top: 6px; max-width: 800px; }
-.lp-why a, .disc a { text-decoration: underline; text-underline-offset: 4px; }
-.lp-why + .disc { margin-top: 32px; }
+.lp-why a { text-decoration: underline; text-underline-offset: 4px; }
 
 /* 料金表：「LP制作費 0円」を月額の上に小さく添える */
 .price-table td .pre { display: block; font-size: 15px; line-height: 1.6; }
