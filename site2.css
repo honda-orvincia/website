@@ -59,7 +59,7 @@ header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom:
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 68px; }
 .logo { font-family: "Noto Serif JP", serif; font-weight: 600; font-size: 19px; line-height: 1.2; letter-spacing: .12em; color: var(--ink); background: none; border: 0; cursor: pointer; padding: 0; text-align: left; }
 .logo small { display: block; margin-top: 4px; font-family: "Noto Sans JP", sans-serif; font-size: 12px; letter-spacing: 0; color: var(--ink-2); font-weight: 500; }
-.nav-links { display: flex; align-items: center; gap: 24px; font-size: 14px; font-weight: 500; }
+.nav-links { display: flex; align-items: center; gap: 18px; font-size: 14px; font-weight: 500; white-space: nowrap; }
 .nav-links a { padding: 8px 0; }
 .nav-links a:hover { text-decoration: underline; text-underline-offset: 6px; }
 .nav-links .nav-cta { display: none; }
@@ -283,11 +283,11 @@ textarea.input-field { resize: vertical; }
 .modal-close { position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; border: 0; background: none; font-size: 24px; line-height: 1; cursor: pointer; color: var(--ink-2); }
 
 /* ===== 画面の幅ごと ===== */
-@media (max-width: 1040px) {
+@media (max-width: 1120px) {
   .hamburger { display: flex; }
   .header-cta { display: none; }
   .nav-links { position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; background: #fff; border-bottom: 1px solid var(--line); max-height: 0; overflow: hidden; opacity: 0; visibility: hidden; transition: opacity .2s ease-out; }
-  .nav-links.open { max-height: 480px; opacity: 1; visibility: visible; }
+  .nav-links.open { max-height: 560px; opacity: 1; visibility: visible; }
   .nav-links a { padding: 16px 24px; border-bottom: 1px solid var(--line-soft); font-size: 16px; }
   .nav-links .nav-cta { display: block; background: var(--mark); font-weight: 700; }
 }
