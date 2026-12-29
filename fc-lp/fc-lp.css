@@ -17,6 +17,15 @@
 .lp-fv figure > a { display: block; }
 .lp-sub { margin: 48px 0 20px; font-weight: 700; }
 
+/* 選ばれる理由：番号つきの一覧 */
+.lp-why { border-top: 1px solid var(--ink); }
+.lp-why li { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 8px; padding: 24px 8px; border-bottom: 1px solid var(--line); }
+.lp-why .n { font-family: "Noto Serif JP", serif; font-size: 28px; font-weight: 600; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.lp-why h3 { font-size: 18px; font-weight: 700; line-height: 1.6; }
+.lp-why p { margin-top: 6px; max-width: 800px; }
+.lp-why a, .disc a { text-decoration: underline; text-underline-offset: 4px; }
+.lp-why + .disc { margin-top: 32px; }
+
 /* 料金表：「LP制作費 0円」を月額の上に小さく添える */
 .price-table td .pre { display: block; font-size: 15px; line-height: 1.6; }
 .hero-note a { text-decoration: underline; text-underline-offset: 4px; }
